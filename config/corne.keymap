@@ -332,9 +332,9 @@
 
         config_layer {
             bindings = <
-&none           &kp LC(NUMBER_1)  &kp LC(NUMBER_2)  &kp LC(NUMBER_3)  &kp LC(NUMBER_4)  &kp LC(N5)  &bt BT_CLR         &kp LA(LC(T))      &kp LC(HOME)       &none       &kp LG(P)   &none
-&none           &kp LG(N1)        &kp LG(NUMBER_2)  &kp LG(N3)        &kp LG(N4)        &kp LG(N5)  &kp C_PREV         &kp C_PP           &kp C_VOLUME_UP    &kp C_NEXT  &kp C_MUTE  &none
-&kp LEFT_SHIFT  &none             &none             &none             &none             &kp LG(N0)  &kp LC(LS(SPACE))  &kp LA(LC(SPACE))  &kp C_VOLUME_DOWN  &none       &none       &kp RIGHT_SHIFT
+&none           &kp LC(NUMBER_1)  &kp LC(NUMBER_2)  &kp LC(NUMBER_3)  &kp LC(NUMBER_4)  &kp LC(N5)  &bt BT_CLR         &kp LA(LC(T))      &kp C_VOLUME_UP    &none       &kp LG(P)   &none
+&none           &kp LG(N1)        &kp LG(NUMBER_2)  &kp LG(N3)        &kp LG(N4)        &kp LG(N5)  &kp C_PREV         &kp C_PP           &kp C_VOLUME_DOWN  &kp C_NEXT  &kp C_MUTE  &none
+&kp LEFT_SHIFT  &none             &none             &none             &none             &kp LG(N0)  &kp LC(LS(SPACE))  &kp LA(LC(SPACE))  &none              &none       &none       &kp RIGHT_SHIFT
                                                     &none             &none             &none       &none              &none              &studio_unlock
             >;
 
